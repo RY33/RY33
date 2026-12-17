@@ -1,59 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130">
 <defs>
-<linearGradient id="pond" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#e3f6ff"/>
-  <stop offset="50%" stop-color="#eefaff"/>
-  <stop offset="100%" stop-color="#ffeff6"/>
+<linearGradient id="pond" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#171b47"/>
+  <stop offset="50%" stop-color="#25285e"/>
+  <stop offset="100%" stop-color="#171b47"/>
 </linearGradient>
-<linearGradient id="koiPink" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0%" stop-color="#ff5c93"/>
-  <stop offset="65%" stop-color="#ff9ebb"/>
-  <stop offset="100%" stop-color="#ffe6ef"/>
+<radialGradient id="mref">
+  <stop offset="0%" stop-color="#ffd5a8" stop-opacity="0.24"/>
+  <stop offset="55%" stop-color="#ff6d91" stop-opacity="0.09"/>
+  <stop offset="100%" stop-color="#ff6d91" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="koiA" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#ff497d"/>
+  <stop offset="65%" stop-color="#ff8fab"/>
+  <stop offset="100%" stop-color="#ffe0eb"/>
 </linearGradient>
-<linearGradient id="koiGold" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0%" stop-color="#ffb830"/>
-  <stop offset="60%" stop-color="#ffe066"/>
-  <stop offset="100%" stop-color="#fff9db"/>
+<linearGradient id="koiB" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="60%" stop-color="#ffd5a8"/>
+  <stop offset="100%" stop-color="#ff8fab"/>
 </linearGradient>
-<clipPath id="kc"><rect width="1200" height="130" rx="18"/></clipPath>
+<clipPath id="kc"><rect width="1200" height="130" rx="16"/></clipPath>
 </defs>
 <style>
-.orbit{animation:orb 14s linear infinite;transform-box:fill-box;transform-origin:center}
+.orbit{animation:orb 15s linear infinite;transform-box:fill-box;transform-origin:center}
 @keyframes orb{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.tail{animation:tl .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:left center}
+.tail{animation:tl .75s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:left center}
 @keyframes tl{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
-.rip{fill:none;stroke:#ff8fab;stroke-width:1.4;animation:rp 3.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes rp{from{transform:scale(.5);opacity:.6}to{transform:scale(2.1);opacity:0}}
-.lotus{animation:lt 3.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.rip{fill:none;stroke:#ff9ebb;stroke-width:1.1;animation:rp 4.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rp{from{transform:scale(.45);opacity:.48}to{transform:scale(2.1);opacity:0}}
+.lotus{animation:lt 3.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 @keyframes lt{from{transform:rotate(-4deg) scale(1)}to{transform:rotate(4deg) scale(1.06)}}
 </style>
 <g clip-path="url(#kc)">
-<rect width="1200" height="130" fill="url(#pond)" stroke="#ccebff" stroke-width="1.5"/>
+<rect width="1200" height="130" fill="url(#pond)" stroke="#4e467c" stroke-opacity="0.5"/>
+<ellipse cx="600" cy="65" rx="220" ry="50" fill="url(#mref)"/>
 <g transform="translate(600,65)">
   <circle class="rip" cx="0" cy="0" r="24" style="animation-delay:0s"/>
-  <circle class="rip" cx="0" cy="0" r="24" style="animation-delay:-1.9s"/>
-  <path d="M-14 2A16 12 0 1 1 8 -10L0 2Z" fill="#a8e8b8"/>
+  <circle class="rip" cx="0" cy="0" r="24" style="animation-delay:-2.2s"/>
+  <path d="M-14 2A16 12 0 1 1 8 -10L0 2Z" fill="#2c3568" stroke="#4e467c" stroke-width="0.9"/>
   <g class="lotus">
-    <ellipse cx="0" cy="0" rx="11" ry="6.5" fill="#ff7aa8"/>
-    <ellipse cx="-6" cy="-2" rx="6.5" ry="4" fill="#ffb3cc" transform="rotate(-22)"/>
-    <ellipse cx="6" cy="-2" rx="6.5" ry="4" fill="#ffb3cc" transform="rotate(22)"/>
-    <circle cx="0" cy="-2" r="3" fill="#ffe066"/>
+    <ellipse cx="0" cy="0" rx="10" ry="6" fill="#ff6d91"/>
+    <ellipse cx="-6" cy="-2" rx="6" ry="3.8" fill="#ff9ebb" transform="rotate(-22)"/>
+    <ellipse cx="6" cy="-2" rx="6" ry="3.8" fill="#ff9ebb" transform="rotate(22)"/>
+    <circle cx="0" cy="-2" r="2.6" fill="#ffd5a8"/>
   </g>
   <g class="orbit">
-    <circle cx="0" cy="0" r="52" fill="#ffffff" fill-opacity="0"/>
+    <circle cx="0" cy="0" r="52" fill="#171b47" fill-opacity="0"/>
     <g transform="translate(0,-34) scale(-0.74,0.74)"><g transform="translate(-45,0)">
-      <path d="M24-6C20-14 33-16 36-4Z" fill="#ff9ebb" opacity="0.78"/>
-      <path d="M24 6C20 14 33 16 36 4Z" fill="#ff9ebb" opacity="0.78"/>
-      <path class="tail" d="M68 0L90-10Q82 0 90 10Z" fill="#ff9ebb" opacity="0.9"/>
-      <path d="M0 0Q18-12 44-7Q62-3 72 0Q62 3 44 7Q18 12 0 0Z" fill="url(#koiPink)"/>
-      <circle cx="11" cy="-3" r="2.2" fill="#362d5e"/><circle cx="10.5" cy="-3.5" r="0.8" fill="#ffffff"/>
+      <path d="M24-6C20-14 33-16 36-4Z" fill="#ff9ebb" opacity="0.58"/>
+      <path d="M24 6C20 14 33 16 36 4Z" fill="#ff9ebb" opacity="0.58"/>
+      <path class="tail" d="M68 0L90-10Q82 0 90 10Z" fill="#ff9ebb" opacity="0.8"/>
+      <path d="M0 0Q18-12 44-7Q62-3 72 0Q62 3 44 7Q18 12 0 0Z" fill="url(#koiA)"/>
+      <circle cx="11" cy="-3" r="2.2" fill="#171b47"/><circle cx="10.5" cy="-3.5" r="0.8" fill="#ffffff"/>
     </g></g>
     <g transform="translate(0,34) scale(0.74,0.74)"><g transform="translate(-45,0)">
-      <path d="M24-6C20-14 33-16 36-4Z" fill="#ffe066" opacity="0.82"/>
-      <path d="M24 6C20 14 33 16 36 4Z" fill="#ffe066" opacity="0.82"/>
-      <path class="tail" d="M68 0L90-10Q82 0 90 10Z" fill="#ffe066" opacity="0.92"/>
-      <path d="M0 0Q18-12 44-7Q62-3 72 0Q62 3 44 7Q18 12 0 0Z" fill="url(#koiGold)"/>
-      <circle cx="11" cy="-3" r="2.2" fill="#362d5e"/><circle cx="10.5" cy="-3.5" r="0.8" fill="#ffffff"/>
+      <path d="M24-6C20-14 33-16 36-4Z" fill="#ffd5a8" opacity="0.55"/>
+      <path d="M24 6C20 14 33 16 36 4Z" fill="#ffd5a8" opacity="0.55"/>
+      <path class="tail" d="M68 0L90-10Q82 0 90 10Z" fill="#ffd5a8" opacity="0.78"/>
+      <path d="M0 0Q18-12 44-7Q62-3 72 0Q62 3 44 7Q18 12 0 0Z" fill="url(#koiB)"/>
+      <circle cx="11" cy="-3" r="2.2" fill="#171b47"/><circle cx="10.5" cy="-3.5" r="0.8" fill="#ffffff"/>
     </g></g>
   </g>
 </g>
