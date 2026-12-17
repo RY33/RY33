@@ -1,17 +1,17 @@
-<a href="https://rohity-exe.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Rohit Yadav - Talk to my Voice AI"/></a>
+<a href="https://rohity-exe.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Rohit Yadav - Talk to my Live Voice AI"/></a>
 
 <p align="center">
-  <a href="https://rohity-exe.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20TALK%20TO%20MY%20VOICE%20AI%20%E2%80%94%20ROHIT.EXE-LIVE%20DEMO-ff3b7a?style=for-the-badge&labelColor=2d3166" height="46" alt="Talk to my Voice AI — Rohit.exe Live Demo"/></a>
+  <a href="https://rohity-exe.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20TALK%20TO%20MY%20VOICE%20AI%20%E2%80%94%20ROHIT.EXE-LIVE%20NOW-ff497d?style=for-the-badge&labelColor=2e3168" height="46" alt="Talk to my Voice AI — Rohit.exe Live Now"/></a>
 </p>
 <p align="center">
-  <b>Skip scrolling — <a href="https://rohity-exe.vercel.app/">talk directly to my live voice AI</a></b> about my engineering work, company projects, or to book a meeting.
+  <b>Skip scrolling — <a href="https://rohity-exe.vercel.app/">talk directly to my live voice AI</a></b> about my live production work, company projects, or to book a meeting.
 </p>
 
 <img align="right" src="https://github.com/00Utkarsh00/00Utkarsh00/blob/main/snake/IMG_3457.gif?raw=true" width="170" alt="Spinning anime girl"/>
 
 ### こんにちは, I’m Rohit 🌸
 
-I build **real-time voice agents** and **grounded retrieval systems**.
+I build **live real-time voice agents** and **grounded retrieval systems**.
 
 - 💼 **Full Stack Engineer (AI)** at **Worldline India** *(Current)*
 - 🚀 Previously **Founding AI Engineer** at **Somirai**
@@ -23,28 +23,28 @@ I build **real-time voice agents** and **grounded retrieval systems**.
 
 <img src="assets/work.svg" width="100%" alt="Work"/>
 
-### 💼 Full Stack Engineer (AI) · **Worldline India** *(Current)*
+### 💼 Full Stack Engineer (AI) · **Worldline India** *(Current — Live Production Systems)*
 
-| Company Project | What I Built | Stack |
-|---|---|---|
-| **Telephonic Voice AI** | Real-time merchant support phone agent engineered for low-latency spoken conversations | `Pipecat` · `STT / TTS / VAD` · `Parallel RAG` |
-| **HR Policy RAG Assistant** | Enterprise Q&A pipeline combining hybrid retrieval, reranking, and Self-RAG claim verification over **1,000+ documents** | `Hybrid RAG` · `Reranking` · `Self-RAG` |
-| **POS Device Platform** | Remote fleet diagnostics and real-time terminal command execution platform | `Node.js` · `React` · `PostgreSQL` · `Redis` · `MQTT` |
+| Company Project | Status | What I Built | Stack |
+|---|---|---|---|
+| **Telephonic Voice AI** | `🟢 Live` | Live real-time merchant support phone agent supporting **50k merchants** with low-latency spoken conversations | `Pipecat` · `STT / TTS / VAD` · `Parallel RAG` |
+| **HR Policy RAG Assistant** | `🟢 Live` | Live enterprise Q&A pipeline combining hybrid retrieval, reranking, and Self-RAG claim verification over **1,000+ documents** | `Hybrid RAG` · `Reranking` · `Self-RAG` |
+| **POS Device Platform** | `🟢 Live` | Live remote fleet diagnostics and real-time terminal command execution platform | `Node.js` · `React` · `PostgreSQL` · `Redis` · `MQTT` |
 
 ### 🚀 Founding AI Engineer · **Somirai** *(Previous)*
 
-| Company Project | What I Built | Stack |
-|---|---|---|
-| **Fertility AI** | Built and shipped personalized conversational AI agents as Founding AI Engineer for a consumer health app serving **10k+ users** | `LangChain` · `AI Agents` · `Python` |
+| Company Project | Status | What I Built | Stack |
+|---|---|---|---|
+| **Fertility AI** | `🟢 Live` | Built and shipped live personalized conversational AI agents as Founding AI Engineer for a consumer health app serving **10k+ users** | `LangChain` · `AI Agents` · `Python` |
 
 <img src="assets/koi.svg" width="100%" alt="Swimming koi"/>
 
 <img src="assets/projects.svg" width="100%" alt="Projects"/>
 
-- [**Rohit.exe**](https://rohity-exe.vercel.app/): a live voice portfolio you can talk to and book a meeting with · [code](https://github.com/RY33/rohit-exe)
-- [**SneakyKitty**](https://github.com/RY33/SneakyKitty-GoogleMeetAssistant): a Google Meet assistant for notes and minutes
-- [**SpeakMate AI**](https://github.com/RY33/speakmate-ai): a spoken-English tutor for Hindi speakers
-- [**Newspaper Reader**](https://github.com/RY33/Newspaper-Reader): newspaper pages to audio with YOLOv8
+- `🟢 Live` [**Rohit.exe**](https://rohity-exe.vercel.app/): live interactive voice AI portfolio you can talk to and book a meeting with · [code](https://github.com/RY33/rohit-exe)
+- `🟢 Live` [**SneakyKitty**](https://github.com/RY33/SneakyKitty-GoogleMeetAssistant): joins live Google Meet calls, takes notes, and emails meeting minutes
+- `🟢 Live` [**SpeakMate AI**](https://github.com/RY33/speakmate-ai): live spoken-English tutor for Hindi speakers
+- `🟢 Live` [**Newspaper Reader**](https://github.com/RY33/Newspaper-Reader): turns newspaper pages into audio with YOLOv8
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -63,5 +63,5 @@ I build **real-time voice agents** and **grounded retrieval systems**.
 </p>
 
 <p align="center">
-  <a href="mailto:rohity3302@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/rohity33/">LinkedIn</a> · <a href="https://rohity-exe.vercel.app/">Talk to Rohit.exe</a>
+  <a href="mailto:rohity3302@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/rohity33/">LinkedIn</a> · <a href="https://rohity-exe.vercel.app/">Live Voice AI (Rohit.exe)</a>
 </p>
