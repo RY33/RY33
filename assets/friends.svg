@@ -95,7 +95,7 @@
 </g>
 <rect y="142" width="1200" height="23" fill="url(#fdeck)"/>
 <rect y="142" width="1200" height="3" fill="#3a3970"/>
-<g transform="translate(320,126)" class="fbob">
+<g transform="translate(320,126)"><g class="fbob">
   <path class="ftail" d="M12 12Q38 8 34-12" fill="none" stroke="#18183b" stroke-width="6" stroke-linecap="round"/>
   <ellipse cx="0" cy="4" rx="18" ry="15" fill="#18183b"/>
   <circle cx="0" cy="-14" r="14" fill="#18183b"/>
@@ -103,8 +103,8 @@
   <path d="M-10-22L-11-31L-5-25Z" fill="#ff8fab" opacity="0.7"/><path d="M10-22L11-31L5-25Z" fill="#ff8fab" opacity="0.7"/>
   <g class="fblink"><ellipse cx="-5" cy="-14" rx="2.4" ry="3.2" fill="#ffd5a8"/><ellipse cx="5" cy="-14" rx="2.4" ry="3.2" fill="#ffd5a8"/></g>
   <path d="M-11-2Q0 4 11-2" fill="none" stroke="#ff6d91" stroke-width="3" stroke-linecap="round"/>
-</g>
-<g transform="translate(600,126)" class="fbob" style="animation-delay:-1.2s">
+</g></g>
+<g transform="translate(600,126)"><g class="fbob" style="animation-delay:-1.2s">
   <path class="ftail" d="M10 12Q34 4 30-14" fill="none" stroke="#22204d" stroke-width="5.5" stroke-linecap="round"/>
   <ellipse cx="0" cy="5" rx="16" ry="14" fill="#22204d"/>
   <circle cx="0" cy="-12" r="13" fill="#22204d"/>
@@ -112,15 +112,15 @@
   <path d="M-9-20L-10-28L-4-23Z" fill="#ff9ebb" opacity="0.7"/><path d="M9-20L10-28L4-23Z" fill="#ff9ebb" opacity="0.7"/>
   <g class="fblink" style="animation-delay:-1.8s"><ellipse cx="-4.5" cy="-12" rx="2.2" ry="3" fill="#ff9ebb"/><ellipse cx="4.5" cy="-12" rx="2.2" ry="3" fill="#ff9ebb"/></g>
   <path d="M-10-1Q0 4 10-1" fill="none" stroke="#ffd5a8" stroke-width="2.5" stroke-linecap="round"/>
-</g>
-<g transform="translate(650,129)" class="fbob" style="animation-delay:-0.5s">
+</g></g>
+<g transform="translate(650,129)"><g class="fbob" style="animation-delay:-0.5s">
   <path class="ftail" d="M-8 10Q-28 4-24-10" fill="none" stroke="#2a275c" stroke-width="4.5" stroke-linecap="round"/>
   <ellipse cx="0" cy="4" rx="13" ry="11" fill="#2a275c"/>
   <circle cx="0" cy="-10" r="10.5" fill="#2a275c"/>
   <path d="M-9-15L-11-26L-2-19Z" fill="#2a275c"/><path d="M9-15L11-26L2-19Z" fill="#2a275c"/>
   <g class="fblink" style="animation-delay:-0.9s"><circle cx="-3.8" cy="-10" r="2" fill="#ffd5a8"/><circle cx="3.8" cy="-10" r="2" fill="#ffd5a8"/></g>
   <path d="M-8 0Q0 3 8 0" fill="none" stroke="#ff8fab" stroke-width="2.2" stroke-linecap="round"/>
-</g>
+</g></g>
 <circle class="ff" cx="150" cy="96" r="2" style="animation-delay:-0.5s"/>
 <circle class="ff" cx="270" cy="84" r="1.8" style="animation-delay:-2.4s"/>
 <circle class="ff" cx="495" cy="92" r="2.2" style="animation-delay:-4.1s"/>
