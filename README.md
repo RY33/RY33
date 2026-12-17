@@ -19,7 +19,7 @@ I build **live real-time voice agents** and **grounded retrieval systems**.
 
 <br clear="right"/>
 
-<img src="assets/friends.svg" width="100%" alt="Animated anime friends and cats"/>
+<img src="assets/friends.svg" width="100%" alt="Twilight anime veranda with paper lanterns and cats"/>
 
 <img src="assets/work.svg" width="100%" alt="Work"/>
 
@@ -37,7 +37,7 @@ I build **live real-time voice agents** and **grounded retrieval systems**.
 |---|---|---|---|
 | **Fertility AI** | `🟢 Live` | Built and shipped live personalized conversational AI agents as Founding AI Engineer for a consumer health app serving **10k+ users** | `LangChain` · `AI Agents` · `Python` |
 
-<img src="assets/koi.svg" width="100%" alt="Swimming koi"/>
+<img src="assets/koi.svg" width="100%" alt="Moonlit twilight koi pond"/>
 
 <img src="assets/projects.svg" width="100%" alt="Projects"/>
 
@@ -50,7 +50,7 @@ I build **live real-time voice agents** and **grounded retrieval systems**.
 
 <img src="assets/stack.svg" width="100%" alt="Stack"/>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,cs,fastapi,nodejs,react,postgres,redis,aws,docker,linux&perline=7" alt="Tech stack"/></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,cs,fastapi,nodejs,react,postgres,redis,aws,docker,linux&perline=7&theme=dark" alt="Tech stack"/></p>
 <p align="center">Pipecat · LiveKit · LangGraph · LangChain · RAG · MCP</p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -58,7 +58,7 @@ I build **live real-time voice agents** and **grounded retrieval systems**.
 <img src="assets/activity.svg" width="100%" alt="Activity"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RY33&hide_border=true&background=fff4f8&ring=ff6f91&fire=ffb300&currStreakLabel=ff6f91&sideLabels=5a8fd8&currStreakNum=3b3f75&sideNums=3b3f75&dates=5a8fd8" alt="Streak"/><br/>
+  <img src="https://streak-stats.demolab.com?user=RY33&hide_border=true&background=1b1f4e&ring=ff6d91&fire=ffd5a8&currStreakLabel=ff9ebb&sideLabels=c7bfff&currStreakNum=ffffff&sideNums=ffffff&dates=a9a2d6" alt="Streak"/><br/>
   <img src="https://raw.githubusercontent.com/RY33/RY33/output/snake.svg" width="100%" alt="Contribution snake"/>
 </p>
 
