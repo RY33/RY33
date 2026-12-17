@@ -1,8 +1,16 @@
 <a href="https://rohity-exe.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Rohit Yadav - talk to my voice AI"/></a>
 
-<p align="center"><img src="https://github.com/00Utkarsh00/00Utkarsh00/blob/main/snake/IMG_3457.gif?raw=true" width="120" alt="Spinning anime girl"/></p>
+<img align="right" src="https://github.com/00Utkarsh00/00Utkarsh00/blob/main/snake/IMG_3457.gif?raw=true" width="170" alt="Spinning anime girl"/>
 
-<p align="center">I build real-time voice agents and retrieval systems.<br/>Full Stack Engineer (AI) at Worldline India · CSE, IIIT Kota</p>
+### こんにちは, I’m Rohit 🌸
+
+I build real-time voice agents and retrieval systems.
+
+Full Stack Engineer (AI) at Worldline India · CSE, IIIT Kota
+
+<br clear="right"/>
+
+<img src="assets/friends.svg" width="100%" alt="Animated anime friends and cats"/>
 
 <a href="https://rohity-exe.vercel.app/"><img src="assets/voice.svg" width="100%" alt="Talk to my voice AI"/></a>
 
@@ -14,6 +22,8 @@
 | **HR Policy RAG Assistant** | Hybrid retrieval, reranking and Self-RAG claim verification over 1,000+ documents |
 | **POS Device Platform** | Remote diagnostics and commands with Node.js, React, PostgreSQL, Redis and MQTT |
 | **Fertility AI** | Personalized LangChain agents for a health app with 10k+ users |
+
+<img src="assets/koi.svg" width="100%" alt="Swimming koi"/>
 
 <img src="assets/projects.svg" width="100%" alt="Projects"/>
 
@@ -34,7 +44,7 @@
 <img src="assets/activity.svg" width="100%" alt="Activity"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RY33&hide_border=true&background=0f0c29&ring=f08fb0&fire=ffb7c9&currStreakLabel=ffb7c9&sideLabels=b69cff&currStreakNum=ffffff&sideNums=ffffff&dates=8b7fa8" alt="Streak"/><br/>
+  <img src="https://streak-stats.demolab.com?user=RY33&hide_border=true&background=fff4f8&ring=ff6f91&fire=ffb300&currStreakLabel=ff6f91&sideLabels=5a8fd8&currStreakNum=3b3f75&sideNums=3b3f75&dates=5a8fd8" alt="Streak"/><br/>
   <img src="https://raw.githubusercontent.com/RY33/RY33/output/snake.svg" width="100%" alt="Contribution snake"/>
 </p>
 
