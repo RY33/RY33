@@ -15,7 +15,7 @@ I build **live real-time voice agents** and **grounded retrieval systems**.
 
 - 💼 **Full Stack Engineer (AI)** at **Worldline India** *(Current)*
 - 🚀 Previously **Founding AI Engineer** at **Somirai**
-- 🎓 B.Tech CSE, **Indian Institute of Information Technology, Kota** *(2020–2024)*
+- 🎓 B.Tech CSE, **Indian Institute of Information Technology, Kota**
 
 <br clear="right"/>
 
